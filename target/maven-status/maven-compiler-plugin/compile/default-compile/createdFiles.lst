@@ -1,0 +1,5 @@
+com\klef\fsad\exam\service\TransportService.class
+com\klef\fsad\exam\TransportManagementApplication.class
+com\klef\fsad\exam\model\Transport.class
+com\klef\fsad\exam\controller\TransportController.class
+com\klef\fsad\exam\repository\TransportRepository.class
